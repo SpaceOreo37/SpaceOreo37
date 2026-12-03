@@ -17,11 +17,9 @@ I'm a high school senior in the IB Diploma heading into **CS / engineering**. I 
 
 ## 🛠️ On the workbench
 
-| | Project | What it is |
-|---|---|---|
-| ⚽ | **[soccer-analysis](https://github.com/SpaceOreo37/soccer-analysis)** | Open-source AI match analysis for amateur, youth and high school teams. Coaches drop in the game footage they already have and get back stats *and* real, per-player pointers. Python · computer vision · Apache-2.0. *Early development.* |
-| 🦅 | **Kestrel** *(private)* | My personal JARVIS. A Claude Code agent I text over Telegram that tracks deadlines, plans my days and hands me a daily plan of attack. Runs 24/7 on a self-healing Debian VM in my basement. Next up: **Perch**, a split-flap-style desk display for the day's plan. |
-| 🧪 | **[Skyline EOS](https://github.com/SpaceOreo37/SkylineEquipmentOrganizationSystem)** | Equipment inventory and checkout system for my school's science department, built with a teammate after asking a teacher what slows her down. Tracks every piece of lab gear across 14 rooms. Firebase · Vercel. |
+- ⚽ **[soccer-analysis](https://github.com/SpaceOreo37/soccer-analysis)**: open-source AI match analysis for amateur, youth and high school teams. Coaches drop in the game footage they already have and get back stats *and* real, per-player pointers. `Python` `computer vision` `Apache-2.0` *Early development.*
+- 🦅 **Kestrel** *(private)*: my personal JARVIS. A Claude Code agent I text over Telegram that tracks deadlines, plans my days and hands me a daily plan of attack. Runs 24/7 on a self-healing Debian VM in my basement. Next up: **Perch**, a split-flap-style desk display for the day's plan.
+- 🧪 **[Skyline EOS](https://github.com/SpaceOreo37/SkylineEquipmentOrganizationSystem)**: equipment inventory and checkout system for my school's science department, built with a teammate after asking a teacher what slows her down. Tracks every piece of lab gear across 14 rooms. `Firebase` `Vercel`
 
 ## 🚀 Shipped
 
