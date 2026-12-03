@@ -13,19 +13,19 @@
 
 ---
 
-I'm a high school senior in the IB Diploma heading into **CS / engineering**. I like taking an idea from a napkin sketch to something real people use: a sticker brand, a 3D-printed web shooter, a system my school's science teachers run every day. I build fast with AI coding agents and own the parts that matter: the design, the decisions, the testing and the launch.
+I'm a high school senior in the IB Diploma heading into **CS / engineering**. I like taking an idea from a napkin sketch to something real people use: a sticker brand, a 3D-printed web shooter, an AI that watches soccer. I build fast with AI coding agents and own the parts that matter: the design, the decisions, the testing and the launch.
 
 ## 🛠️ On the workbench
 
 - ⚽ **[soccer-analysis](https://github.com/SpaceOreo37/soccer-analysis)**: open-source AI match analysis for amateur, youth and high school teams. Coaches drop in the game footage they already have and get back stats *and* real, per-player pointers. `Python` `computer vision` `Apache-2.0` *Early development.*
 - 🦅 **Kestrel** *(private)*: my personal JARVIS. A Claude Code agent I text over Telegram that tracks deadlines, plans my days and hands me a daily plan of attack. Runs 24/7 on a self-healing Debian VM in my basement. Next up: **Perch**, a split-flap-style desk display for the day's plan.
-- 🧪 **[Skyline EOS](https://github.com/SpaceOreo37/SkylineEquipmentOrganizationSystem)**: equipment inventory and checkout system for my school's science department, built with a teammate after asking a teacher what slows her down. Tracks every piece of lab gear across 14 rooms. `Firebase` `Vercel`
+- 📐 **[ranbirgill.com](https://ranbirgill.com)**: my portfolio, designed like a drafting table. Project write-ups, a build timeline and "burst builds" (small things, built fast). `Astro` `Vercel`
 
 ## 🚀 Shipped
 
 - 🏂 **[Slopestix](https://slopestix.shop)**: a ski and snowboard sticker brand I founded and run. I drew the designs, coded the storefront and fulfillment dashboard (PHP + Stripe), shipped a mobile app to Google Play, and wired up an n8n + Claude pipeline that drafts the brand's Instagram memes.
 - 🕷️ **[Webshooter V2](https://www.ranbirgill.com/projects/webshooter.html)**: a fully mechanical, wrist-mounted web shooter. 22 printed parts, no electronics. Files are [on Cults3D](https://cults3d.com/en/3d-model/gadget/functional-web-shooter-mechanical-wrist-shooter).
-- ❄️ **[SnowballPVP](https://github.com/SpaceOreo37/SnowballPVP)**: multiplayer browser snowball fights at [sportsduel.app](https://sportsduel.app). Vibe Jam 2025 entry. Got popular enough at school to get blocked by the web filter.
+- ❄️ **[SnowballPVP](https://github.com/SpaceOreo37/SnowballPVP)**: multiplayer browser snowball fights at [sportsduel.app](https://sportsduel.app). Vibe Jam 2025 entry. My friends played it until the school web filter blocked it.
 - 🤝 **[Vynta](https://github.com/SpaceOreo37/Vynta)**: an AI Chrome extension that helps micro-influencers negotiate brand deals, flag risky contract terms and benchmark fair rates. Built in six hours.
 - 🕸️ **[swingfight-game](https://github.com/SpaceOreo37/swingfight-game)** and 🥊 **[rift-brawl](https://github.com/SpaceOreo37/rift-brawl)**: games for playing with friends. Three.js web-swinging and a 2-player pixel-art platform fighter.
 - 🖥️ **AI server rack**: co-designed and built a GPU server rack during an internship. Airflow, cabling, BIOS testing, the works.
@@ -39,7 +39,6 @@ I'm a high school senior in the IB Diploma heading into **CS / engineering**. I 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
